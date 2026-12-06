@@ -1,0 +1,429 @@
+{
+  "site": {
+    "footer": "© 2026",
+    "timezone": "Europe/Moscow",
+    "hero": "media/site/reception.jpg",
+    "atmosphere": [
+      "media/site/lobby.jpg",
+      "media/site/lounge.jpg"
+    ],
+    "partnerTg": "https://t.me/bunnygirlss",
+    "categories": [],
+    "ads": [],
+    "subtitle": "",
+    "countries": [
+      {
+        "code": "DE",
+        "ru": "Германия",
+        "en": "Germany",
+        "de": "Deutschland"
+      },
+      {
+        "code": "AT",
+        "ru": "Австрия",
+        "en": "Austria",
+        "de": "Österreich"
+      },
+      {
+        "code": "CH",
+        "ru": "Швейцария",
+        "en": "Switzerland",
+        "de": "Schweiz"
+      },
+      {
+        "code": "NL",
+        "ru": "Нидерланды",
+        "en": "Netherlands",
+        "de": "Niederlande"
+      },
+      {
+        "code": "BE",
+        "ru": "Бельгия",
+        "en": "Belgium",
+        "de": "Belgien"
+      },
+      {
+        "code": "GR",
+        "ru": "Греция",
+        "en": "Greece",
+        "de": "Griechenland"
+      },
+      {
+        "code": "NZ",
+        "ru": "Новая Зеландия",
+        "en": "New Zealand",
+        "de": "Neuseeland"
+      }
+    ],
+    "xmas": false
+  },
+  "profiles": [
+    {
+      "id": 2,
+      "prices": [
+        [
+          "30 минут",
+          "400",
+          "1000"
+        ],
+        [
+          "1 час",
+          "600",
+          "1000"
+        ],
+        [
+          "2 часа",
+          "800",
+          "1000"
+        ],
+        [
+          "3 часа",
+          "1000",
+          "1000"
+        ],
+        [
+          "12 часов",
+          "3000",
+          "3000"
+        ]
+      ],
+      "priceCols": [
+        "У меня",
+        "По вызову"
+      ],
+      "service": [],
+      "extra": [
+        [
+          "Сопровождение на мероприятия",
+          ""
+        ],
+        [
+          "Ужин в ресторане",
+          ""
+        ],
+        [
+          "Совместные путешествия",
+          ""
+        ],
+        [
+          "Ночь вместе",
+          ""
+        ],
+        [
+          "Свидание на выходные",
+          ""
+        ],
+        [
+          "Классический массаж",
+          ""
+        ],
+        [
+          "Эротический массаж",
+          ""
+        ],
+        [
+          "Стриптиз",
+          ""
+        ],
+        [
+          "Ролевые игры",
+          ""
+        ],
+        [
+          "Встреча с парой",
+          ""
+        ],
+        [
+          "Видеозвонок",
+          ""
+        ],
+        [
+          "Фото вместе",
+          ""
+        ]
+      ],
+      "rules": [],
+      "hygiene": [],
+      "note": "",
+      "scheduleNote": "",
+      "status": "auto",
+      "schedule": [
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        }
+      ],
+      "name": "Lola",
+      "gender": "f",
+      "nation": "ru",
+      "hair": "br",
+      "breast": "3",
+      "priceHour": "400",
+      "tagline": "",
+      "city": "Тбилиси",
+      "district": "Исани",
+      "country": "GE",
+      "category": "",
+      "age": "26",
+      "height": "166",
+      "weight": "48",
+      "priceFrom": "$400",
+      "telegram": "https://t.me/3458939",
+      "whatsapp": "https://wa.me/89769766",
+      "avatar": "media/uploads/6adcb836f02a4498b0b389de1c0c9908.jpeg",
+      "phone": "+55 5959 5959 59",
+      "website": "",
+      "instagram": "",
+      "snapchat": "",
+      "body": "Худощавое",
+      "currency": "USD",
+      "incall": true,
+      "outcall": true,
+      "photos": [
+        "media/uploads/d3c30063b7b64bf185e2617fd12d7734.jpeg"
+      ],
+      "videos": [
+        "media/uploads/66b8ed3e155d46fd8d720b06d22e3b93.mp4"
+      ],
+      "about": "",
+      "viber": false,
+      "langs": [
+        [
+          "Английский",
+          "Базовый"
+        ],
+        [
+          "Русский",
+          "Базовый"
+        ],
+        [
+          "Грузинский",
+          "Свободный"
+        ]
+      ],
+      "frozen": false,
+      "listed": true,
+      "created": 1796133776,
+      "verified": true,
+      "top": true,
+      "updated": 1796133776
+    },
+    {
+      "id": 3,
+      "prices": [
+        [
+          "30 минут",
+          "300",
+          "300"
+        ],
+        [
+          "1 час",
+          "600",
+          "600"
+        ],
+        [
+          "2 часа",
+          "900",
+          "900"
+        ],
+        [
+          "Ночь",
+          "3000",
+          "3000"
+        ]
+      ],
+      "priceCols": [
+        "У меня",
+        "По вызову"
+      ],
+      "service": [],
+      "extra": [
+        [
+          "Сопровождение на мероприятия",
+          ""
+        ],
+        [
+          "Ужин в ресторане",
+          ""
+        ],
+        [
+          "Совместные путешествия",
+          ""
+        ],
+        [
+          "Ночь вместе",
+          ""
+        ],
+        [
+          "Свидание на выходные",
+          ""
+        ],
+        [
+          "Классический массаж",
+          ""
+        ],
+        [
+          "Эротический массаж",
+          ""
+        ],
+        [
+          "Стриптиз",
+          ""
+        ],
+        [
+          "Ролевые игры",
+          ""
+        ],
+        [
+          "Встреча с парой",
+          ""
+        ],
+        [
+          "Видеозвонок",
+          ""
+        ],
+        [
+          "Фото вместе",
+          ""
+        ]
+      ],
+      "rules": [],
+      "hygiene": [],
+      "note": "",
+      "scheduleNote": "",
+      "status": "auto",
+      "schedule": [
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        },
+        {
+          "on": true,
+          "from": "12:00",
+          "to": "00:00"
+        }
+      ],
+      "name": "Алиса",
+      "gender": "f",
+      "nation": "ge",
+      "hair": "bl",
+      "breast": "4",
+      "priceHour": "250",
+      "tagline": "",
+      "city": "Берлин",
+      "district": "1234",
+      "country": "DE",
+      "category": "",
+      "age": "22",
+      "height": "160",
+      "weight": "30",
+      "priceFrom": "$300",
+      "telegram": "https://t.me/lefeded",
+      "whatsapp": "",
+      "avatar": "media/uploads/a790f192da5a4c0aa4a74e67163bc133.jpeg",
+      "phone": "32323232334",
+      "website": "",
+      "instagram": "",
+      "snapchat": "",
+      "body": "Худощавое",
+      "currency": "USD",
+      "incall": true,
+      "outcall": true,
+      "photos": [
+        "media/uploads/6a4a44df0ffa4c4e883e645636945059.jpeg"
+      ],
+      "videos": [],
+      "about": "",
+      "viber": false,
+      "langs": [
+        [
+          "Русский",
+          "Базовый"
+        ]
+      ],
+      "allday": true,
+      "lat": 52.52386,
+      "lng": 13.38334,
+      "agency": 1015,
+      "frozen": false,
+      "listed": true,
+      "created": 1796321286,
+      "updated": 1796321286,
+      "verified": false,
+      "top": false
+    }
+  ],
+  "agencies": [
+    {
+      "id": 1015,
+      "name": "Reiz",
+      "avatar": "",
+      "about": "",
+      "country": "",
+      "city": "",
+      "phone": "",
+      "telegram": "",
+      "whatsapp": "",
+      "top": false,
+      "frozen": false,
+      "created": 1796321071
+    }
+  ]
+}
